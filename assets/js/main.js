@@ -4,7 +4,7 @@ loadHeader();
 loadFooter();
 //Lógica del service worker 
 const BASE_PATH = window.location.hostname.includes("github.io")
-  ? "/pwa_test" // nombre exacto del repositorio
+  ? "/PWA2025" // nombre exacto del repositorio
   : ""; // en local (XAMPP)
 
 if ("serviceWorker" in navigator) {
